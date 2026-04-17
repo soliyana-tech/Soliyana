@@ -1,0 +1,60 @@
+.whole{
+  background: linear-gradient(to right, pink, white);
+font-family: 'Pacifico';
+}
+h1{
+  color: deeppink;
+ text-align: center; 
+  font-weight: bold;
+}
+img{
+  width : 250px;
+  height: 300px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+p {
+  text-indent: 30px;
+  font-size: 20px;
+}
+.bold {
+  font-weight: bold;
+}
+h2{
+  color: red;
+}
+h2.banana{
+  background-color: white ;
+  margin-right: 75%;
+  color: pink;
+}
+ul {
+  list-style-type: circle;
+}
+.type{
+  list-style-type: square;
+}
+h3{
+  font-style: italic;
+}
+img.banana{
+  margin-left: auto;
+}
+div.method{
+  display: inline-block;
+  width: 40%;
+  vertical-align: top;
+  margin-right: 10px;
+}
+div.pic{
+  display: inline-block;
+  width: 50%;
+  margin-left: 10px;
+}
+.last{
+  text-align: center;
+  font-style: italic;
+  font-weight: bold;
+  color: deeppink ;
+}
