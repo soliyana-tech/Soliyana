@@ -1,3 +1,3 @@
 # Soliyana
 My first repository.
-Two cake recipies that I have tried when taking Baking course.
+Two cake recipies that I made after taking Baking course.
